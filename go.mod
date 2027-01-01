@@ -1,6 +1,6 @@
 module github.com/hymkor/go-twopane
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/hymkor/go-termgap v0.1.0
@@ -8,7 +8,7 @@ require (
 	github.com/mattn/go-tty v0.0.4
 	github.com/nyaosorg/go-windows-mbcs v0.3.1
 	golang.org/x/sys v0.5.0
-	golang.org/x/text v0.6.0
+	golang.org/x/text v0.39.0
 )
 
 require (
